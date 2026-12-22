@@ -1,49 +1,74 @@
-# Welcome to your Lovable project
+# Komal Ghadi | UI/UX & Product Design Portfolio
 
-This project was built with [Lovable](https://lovable.dev).
+Welcome to my portfolio! I'm Komal Ghadi, a UI/UX Designer and aspiring Product Designer with a background in software quality engineering.
 
-## Build with Lovable
+I enjoy turning ideas into intuitive, thoughtful, and user-friendly digital experiences. My approach combines design thinking, product understanding, and hands-on frontend implementation.
 
-Open your project in the [Lovable editor](https://lovable.dev) and keep building.
+## About Me
 
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: connect the project to GitHub and every change made in Lovable is committed straight to your repository.
-- **Full ownership**: this code is yours. Push to your repository and your changes sync back into Lovable, ready for your next prompt.
+- UI/UX and Product Design
+- User flows and information architecture
+- Wireframing and prototyping
+- Responsive web design
+- Design systems and visual consistency
+- Frontend implementation
 
-## Development
+## Featured Projects
 
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
+### 1. Ira Nourish Plan
+**AI-powered Child Nutrition Companion**
 
-```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm install
-npm run dev
-```
+A concept for helping parents plan meals, monitor nutrition, and make informed food choices for their children.
 
-## Built with
+- [Live Website](https://ira-nourish-plan-demo.vercel.app/)
+- [GitHub Repository](https://github.com/KomalDalvi1998/ira-nourish-plan-demo)
 
-- TanStack Start
-- TypeScript
-- React
-- Tailwind CSS
+### 2. Learnly
+**Early Learning & Homeschooling Companion**
 
-## Local portfolio images
+A learning platform concept designed to help parents plan activities, follow learning progress, and support their child's development.
 
-All original images are included as real WebP files in `public/images`. The portfolio uses root-relative `/images/...` paths; it does not need Lovable's asset proxy to display images. No image has been resized, recompressed or replaced, and no layout has changed. Download the updated codebase before running the commands above.
+- [Live Website](https://learnly-learning-companion-demo.vercel.app/)
+- [GitHub Repository](https://github.com/KomalDalvi1998/learnly-learning-companion-demo)
 
-Image inventory:
-- `portrait.webp`: Home and About portrait.
-- `approach.webp`: Approach workspace image.
-- `beyond-work.webp`: About decorative image.
-- `contact-greenery.webp`: Contact decorative image.
-- `learnly-preview.webp`, `ira-preview.webp`, `aurea-preview.webp`, `nira-cover.webp`: project cards and case-study covers.
-- `learnly-screen-1.webp` through `learnly-screen-4.webp`: Learnly screenshots.
-- `ira-screen-1.webp` through `ira-screen-4.webp`: Ira screenshots.
-- `aurea-screen-1.webp` through `aurea-screen-4.webp`: Studio Aurea screenshots.
-- `nira-screen-1.webp` through `nira-screen-4.webp`: Nira screenshots.
-- `contact-botanical.webp` and `nira-preview.webp`: earlier originals retained for completeness; not currently displayed.
+### 3. Nira Botanics
+**Botanical Skincare E-commerce Website**
 
-`public/images/manifest.json` records file sizes and SHA-256 checksums for all 26 originals. The existing `src/assets/*.asset.json` files are retained only as source provenance and are no longer imported by the website. `public/favicon.svg` remains the local browser-tab icon.
+A skincare shopping experience focused on product presentation, clear information, and a cohesive visual identity.
 
-Images work without a Lovable connection. The contact form still uses the existing Lovable Cloud service and requires the exported environment configuration and network access; this image fix does not change message delivery.
+- [Live Website](https://nira-botanics.vercel.app/)
+- [GitHub Repository](https://github.com/KomalDalvi1998/nira-botanics)
+
+### 4. Studio Aurea
+**Interior Design Studio Website**
+
+A website concept for an interior design studio, showcasing its services, design aesthetic, and portfolio.
+
+- [Live Website](https://studio-aurea-ten.vercel.app/)
+- [GitHub Repository](https://github.com/KomalDalvi1998/studio-aurea)
+
+## Tools & Technologies
+
+**Design:** Figma
+
+**Frontend:** HTML, CSS, JavaScript, React
+
+**Development & Deployment:** VS Code, Git, GitHub, Vercel
+
+**Backend & AI:** Supabase, AI integrations
+
+## Background
+
+Previously worked as a Test Automation Engineer at Tata Consultancy Services, with experience in Selenium, Java, and TestNG.
+
+My quality engineering background helps me approach design with attention to usability, consistency, and detail.
+
+## Contact
+
+- **Email:** jkomaldalvi317@gmail.com
+- **LinkedIn:** [Komal Ghadi](https://linkedin.com/in/komal-dalvi-ab1182154)
+- **GitHub:** [KomalDalvi1998](https://github.com/KomalDalvi1998)
+
+---
+
+*Thank you for visiting my portfolio!*
