@@ -1,0 +1,14 @@
+# Portfolio work
+- [ ] Publish publicly and verify the unchanged resume URL and button in a fresh signed-out browser; awaiting owner publication approval.
+- [x] Rebuild Home, Work, About, Approach and Contact using the approved emerald references.
+- [x] Rebuild four colour-themed case studies with supplied project visuals and accurate AI status.
+- [x] Connect and verify private contact submission storage and owner notification.
+- [x] Verify nine pages, URL-based filters, screen galleries, mobile navigation and per-page metadata.
+- [x] Verify the unchanged original resume PDF, application/pdf static serving and exact-filename downloads on all nine pages, desktop and touch-mobile; add a new-tab fallback.
+- [x] Connect and verify supplied live website/GitHub links on all cards and case studies; remove outdated placeholder and video actions.
+- [x] Connect the new public Studio Aurea URL and verify access without sign-in on desktop and mobile.
+- [x] Include exact original images locally and switch all displayed images to local paths.
+- [x] Verify image decoding on all nine pages and with npm run dev.
+- [x] Add and verify top Work links and circular project navigation with thumbnails on all four case studies.
+- [x] Update only About to the new reference and verify skill interactions and desktop/mobile layouts.
+- [x] Link About’s React skill only to owner-confirmed Learnly and verify it.

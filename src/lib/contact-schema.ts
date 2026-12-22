@@ -1,0 +1,2 @@
+import { z } from 'zod';
+export const contactSchema=z.object({name:z.string().trim().min(1,'Please enter your name.').max(100),email:z.string().trim().email('Please enter a valid email address.').max(255),category:z.enum(['Full-time opportunity','Project collaboration','Design enquiry','Just saying hello']),message:z.string().trim().min(10,'Please include at least 10 characters in your message.').max(5000),trap:z.string().max(200).default('')});
